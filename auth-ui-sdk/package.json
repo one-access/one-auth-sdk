@@ -1,0 +1,49 @@
+{
+  "name": "@oneauth/sdk",
+  "version": "1.0.0",
+  "description": "Modern authentication SDK for React, Next.js and vanilla JavaScript",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/shared --workspace=packages/react --workspace=packages/nextjs",
+    "dev": "npm run dev --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "rm -rf packages/*/dist packages/*/node_modules node_modules examples/*/node_modules",
+    "dev:setup": "npm install && npm run build",
+    "dev:examples:setup": "cd examples/react-quickstart && npm install && cd ../nextjs-quickstart && npm install",
+    "dev:react": "cd examples/react-quickstart && npm run dev",
+    "dev:nextjs": "cd examples/nextjs-quickstart && npm run dev",
+    "release:prepare": "npm run build && npm run test:run --workspaces --if-present",
+    "release:pack": "npm pack --workspace packages/shared --workspace packages/react --workspace packages/nextjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0",
+    "tsup": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "authentication",
+    "oauth",
+    "react",
+    "nextjs",
+    "typescript",
+    "sdk"
+  ],
+  "author": "OneAccess Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/one-access/one-auth-ui.git"
+  },
+  "homepage": "https://github.com/one-access/one-auth-ui#readme",
+  "bugs": {
+    "url": "https://github.com/one-access/one-auth-ui/issues"
+  }
+}

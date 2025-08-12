@@ -1,0 +1,58 @@
+{
+  "name": "oneauth-shared",
+  "version": "1.0.7",
+  "description": "Shared components, styles and core authentication logic for OneAuth SDK",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:dev": "tsup --watch",
+    "build:analyze": "tsup --metafile && npx esbuild-visualizer dist/metafile-*.json",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest run --coverage",
+    "test:ui": "vitest --ui",
+    "lint": "tsc --noEmit",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "size": "size-limit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@size-limit/preset-small-lib": "^11.0.0",
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^1.0.0",
+    "@vitest/ui": "^1.0.0",
+    "esbuild-visualizer": "^0.6.0",
+    "jsdom": "^23.0.0",
+    "size-limit": "^11.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "peerDependencies": {},
+  "keywords": [
+    "authentication",
+    "oauth",
+    "jwt",
+    "ui",
+    "components",
+    "shared",
+    "core"
+  ],
+  "author": "OneAccess Team",
+  "license": "MIT"
+}

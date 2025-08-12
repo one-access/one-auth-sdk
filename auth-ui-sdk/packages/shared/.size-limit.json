@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Full package (ESM)",
+    "path": "dist/index.js",
+    "limit": "50 KB",
+    "gzip": true
+  },
+  {
+    "name": "Core only (ESM)",
+    "path": "dist/core/index.js",
+    "limit": "35 KB",
+    "gzip": true
+  },
+  {
+    "name": "OneAuth Client only",
+    "path": "dist/index.js",
+    "import": "{ OneAuthClient }",
+    "limit": "30 KB",
+    "gzip": true
+  },
+  {
+    "name": "Security utilities only",
+    "path": "dist/security/index.js",
+    "limit": "8 KB",
+    "gzip": true
+  },
+  {
+    "name": "Token utilities only",
+    "path": "dist/index.js",
+    "import": "{ TokenUtils }",
+    "limit": "5 KB",
+    "gzip": true
+  },
+  {
+    "name": "UI components (ESM)",
+    "path": "dist/ui/index.js",
+    "limit": "15 KB",
+    "gzip": true
+  }
+]
